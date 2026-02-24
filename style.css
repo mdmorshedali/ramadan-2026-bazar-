@@ -1,0 +1,417 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    padding: 20px;
+}
+
+/* Header - Red Theme */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #DF0000, #B30000);
+    border-radius: 35px;
+    color: white;
+    box-shadow: 0 15px 30px rgba(223,0,0,0.3);
+}
+
+.header h1 {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.header h1 span {
+    background: #FFD814;
+    color: #DF0000;
+    padding: 5px 20px;
+    border-radius: 60px;
+    font-size: 0.4em;
+    font-weight: 600;
+    margin-left: 12px;
+    display: inline-block;
+}
+
+.total-price-card {
+    background: #FFD814;
+    color: #DF0000;
+    padding: 20px 40px;
+    border-radius: 60px;
+    display: inline-block;
+    margin: 20px auto 0;
+    box-shadow: 0 10px 25px rgba(255,216,20,0.4);
+    border: 3px solid white;
+}
+
+.total-price-card .big-number {
+    font-size: 3.2em;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(5px);
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Tab Bar */
+.tab-bar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0 20px;
+}
+
+.tab {
+    background: white;
+    border: 2px solid #FFD814;
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.tab-button {
+    padding: 15px 30px;
+    border: none;
+    background: white;
+    color: #DF0000;
+    font-size: 1.1em;
+    font-weight: 600;
+    font-family: 'Hind Siliguri', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-right: 2px solid #FFD814;
+}
+
+.tab-button:last-child {
+    border-right: none;
+}
+
+.tab-button:hover {
+    background: #FFD814;
+    color: #DF0000;
+}
+
+.tab-button.active {
+    background: #DF0000;
+    color: white;
+    border-color: #DF0000;
+}
+
+.tab-price {
+    background: #DF0000;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 1.3em;
+    font-weight: 700;
+    display: inline-block;
+    margin-left: 15px;
+}
+
+/* Search */
+.search-box {
+    max-width: 600px;
+    margin: 30px auto;
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 18px 25px 18px 60px;
+    border: none;
+    border-radius: 60px;
+    font-size: 1.2em;
+    font-family: 'Hind Siliguri', sans-serif;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border: 2px solid #FFD814;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #DF0000;
+    box-shadow: 0 8px 25px rgba(223,0,0,0.2);
+}
+
+.search-box i {
+    position: absolute;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #DF0000;
+    font-size: 1.5em;
+}
+
+/* Products Grid */
+.products-grid {
+    max-width: 1400px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+/* Product Card */
+.product-card {
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    position: relative;
+    border: 2px solid #FFD814;
+}
+
+.product-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 45px rgba(223,0,0,0.2);
+    border-color: #DF0000;
+}
+
+.product-image-container {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 4px solid #FFD814;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.08);
+}
+
+.serial-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #DF0000;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    font-weight: 800;
+    z-index: 2;
+    border: 3px solid #FFD814;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.product-info {
+    padding: 22px;
+}
+
+.product-name-bn {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #DF0000;
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+.product-name-en {
+    color: #666;
+    font-size: 0.95em;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #FFD814;
+}
+
+.price-section {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.current-price {
+    font-size: 2em;
+    font-weight: 800;
+    color: #DF0000;
+}
+
+.original-price {
+    font-size: 1.3em;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 2px solid #FFD814;
+}
+
+.store-badge {
+    background: #DF0000;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 40px;
+    font-size: 1em;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.view-btn {
+    background: #FFD814;
+    border: none;
+    color: #DF0000;
+    padding: 10px 25px;
+    border-radius: 40px;
+    font-weight: 700;
+    transition: all 0.3s;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 1em;
+    border: 2px solid #FFD814;
+}
+
+.product-card:hover .view-btn {
+    background: #DF0000;
+    color: white;
+    border-color: #DF0000;
+}
+
+/* Copy Area */
+.copy-area {
+    background: white;
+    padding: 30px;
+    border-radius: 35px;
+    margin: 40px auto;
+    max-width: 1200px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    border: 3px solid #FFD814;
+}
+
+.copy-area h3 {
+    color: #DF0000;
+    margin-bottom: 20px;
+    font-size: 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-summary {
+    background: #FFD814;
+    padding: 20px 30px;
+    border-radius: 50px;
+    margin-bottom: 25px;
+    color: #DF0000;
+    font-weight: 700;
+    font-size: 1.4em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-summary .big-number {
+    font-size: 2em;
+    font-weight: 900;
+}
+
+.copy-btn {
+    background: #DF0000;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 60px;
+    font-size: 1.3em;
+    font-weight: 700;
+    font-family: 'Hind Siliguri', sans-serif;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: all 0.3s;
+    border: 3px solid #FFD814;
+}
+
+.copy-btn:hover {
+    background: #B30000;
+    transform: scale(1.05);
+}
+
+.copy-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f8f9fa;
+    border-radius: 25px;
+    overflow: hidden;
+    font-size: 1em;
+}
+
+.copy-table th {
+    background: #DF0000;
+    color: white;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+.copy-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #FFD814;
+}
+
+.copy-table tr:hover {
+    background: #fff3cd;
+}
+
+.copy-table tfoot tr {
+    background: #FFD814;
+    font-weight: 800;
+}
+
+.footer {
+    text-align: center;
+    color: #666;
+    margin-top: 50px;
+    padding: 30px;
+    background: white;
+    border-radius: 60px;
+    border: 2px solid #FFD814;
+}
+
+@media (max-width: 768px) {
+    .header h1 { font-size: 2.2em; }
+    .products-grid { grid-template-columns: 1fr; }
+    .tab-button { padding: 10px 15px; font-size: 0.9em; }
+}

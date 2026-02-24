@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛒বিট কোড ইফতার শপিং লিস্ট ২০২৬</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>🛍️ বিট কোড ইফতার শপিং <span>২০২৬</span></h1>
+    <p>স্বপ্ন থেকে সংগ্রহ করা সঠিক দাম | ২৩ ফেব্রুয়ারি ২০২৬</p>
+    
+    <div class="total-price-card" id="totalPriceCard">
+        <div style="font-size: 1.3em;">🛒 মোট আনুমানিক ব্যয়</div>
+        <div class="big-number" id="totalAmount">০</div>
+        <div>(১৭ টি পণ্য)</div>
+    </div>
+
+    <div class="stats-container">
+        <div class="stat-box">
+            <span class="number" id="totalItems">১৭</span> টি পণ্য
+        </div>
+        <div class="stat-box">
+            <span class="number" id="totalItemsWithOffer">৬</span> টি অফার
+        </div>
+    </div>
+</div>
+
+
+<div class="tab-bar" id="tabBar">
+    <div class="tab">
+        <button class="tab-button active" onclick="switchTab('all')">সব পণ্য</button>
+        <button class="tab-button" onclick="switchTab('মসলা')">মসলা</button>
+        <button class="tab-button" onclick="switchTab('নুডলস')">নুডলস</button>
+        <button class="tab-button" onclick="switchTab('ডাল')">ডাল</button>
+        <button class="tab-button" onclick="switchTab('তেল')">তেল</button>
+        <button class="tab-button" onclick="switchTab('চাল')">চাল ও আটা</button>
+    </div>
+    <div class="tab-price" id="tabTotalPrice">মোট: ৳০</div>
+</div>
+
+<div class="search-box">
+    <i>🔍</i>
+    <input type="text" id="searchInput" placeholder="পণ্যের নাম লিখুন...">
+</div>
+
+<div id="productsGrid" class="products-grid"></div>
+
+<div class="copy-area">
+    <h3>
+        📋 সম্পূর্ণ তালিকা
+        <span style="font-size: 1.2em; color: #DF0000;" id="copyTotal"></span>
+    </h3>
+    
+    <div class="total-summary">
+        <span>সর্বমোট মূল্য:</span>
+        <span class="big-number" id="summaryTotal">০</span>
+    </div>
+    
+    <button class="copy-btn" onclick="copyToClipboard()">
+        📋 তালিকা কপি করুন (ক্রমিক নম্বর ও দাম সহ)
+    </button>
+    
+    <div style="overflow-x: auto;">
+        <table class="copy-table" id="productTable">
+            <thead>
+                <tr>
+                    <th>ক্রমিক</th>
+                    <th>পণ্যের নাম (বাংলা)</th>
+                    <th>ইংরেজি নাম</th>
+                    <th>পরিমাণ</th>
+                    <th>দাম</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4" style="text-align: right; font-size: 1.2em;">মোট মূল্য:</td>
+                    <td id="footerTotal" style="font-size: 1.3em;">০</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+<div class="footer">
+    <p>🛒 যেকোনো পণ্যে ক্লিক করলে সরাসরি স্বপ্নতে নিয়ে যাবে</p>
+    <p>⭐ সব মূল্য স্বপ্ন ডট কম থেকে ২৩ ফেব্রুয়ারি ২০২৬ তারিখে সংগ্রহ করা</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
